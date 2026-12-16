@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "generated": "2026-12-16T19:50:13+00:00",
+  "companies": [
+   {
+    "company": "Acme Pay (fictional)",
+    "ats": "greenhouse",
+    "ok": true,
+    "postings": 3,
+    "matched": 2
+   },
+   {
+    "company": "Northwind Wealth (fictional)",
+    "ats": "lever",
+    "ok": true,
+    "postings": 2,
+    "matched": 1
+   },
+   {
+    "company": "Lumen Credit (fictional)",
+    "ats": "ashby",
+    "ok": true,
+    "postings": 2,
+    "matched": 2
+   },
+   {
+    "company": "Missing Co",
+    "ats": "lever",
+    "ok": false,
+    "error": "<urlopen error 404 board not found>"
+   }
+  ],
+  "total": 4,
+  "new": 4,
+  "sample": true
+ },
+ "jobs": [
+  {
+   "company": "Acme Pay (fictional)",
+   "title": "Senior Product Manager, UPI Payments",
+   "location": "Bengaluru, India",
+   "url": "https://example.com/acmepay/1",
+   "posted": "2026-12-14T19:50:13.882356+00:00",
+   "source": "Greenhouse",
+   "id": "gh-acmepay-1",
+   "age_days": 2,
+   "score": 100,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Location fits",
+    "Posted this week",
+    "Mentions upi, payments, onboarding, kyc, fraud"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Own UPI payments and onboarding for 20M consumers. Experience with KYC, fraud and experimentation (A/B tests).",
+   "other_locations": [
+    "Mumbai, India"
+   ]
+  },
+  {
+   "company": "Northwind Wealth (fictional)",
+   "title": "Lead Product Manager - Wealth & Mutual Funds",
+   "location": "Remote - India",
+   "url": "https://example.com/northwind/a1",
+   "posted": "2026-12-11T19:50:13.882000+00:00",
+   "source": "Lever",
+   "id": "lv-northwind-a1",
+   "age_days": 5,
+   "score": 100,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Location fits",
+    "Posted this week",
+    "Mentions wealth, mutual fund, llm, investments, fintech"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Build our investments and mutual fund platform. LLM-powered advice, personalisation and growth. B2C fintech"
+  },
+  {
+   "company": "Lumen Credit (fictional)",
+   "title": "Group Product Manager, AI Platform",
+   "location": "Singapore (Remote)",
+   "url": "https://example.com/lumen/x10",
+   "posted": "2026-12-10T19:50:13.882356+00:00",
+   "source": "Ashby",
+   "id": "ab-lumen-x10",
+   "age_days": 6,
+   "score": 82,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Posted this week",
+    "Mentions llm, agentic, evals, consumer, ai"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Agentic AI, evals and LLM platform for consumer apps."
+  },
+  {
+   "company": "Lumen Credit (fictional)",
+   "title": "Product Manager, Credit Risk & Collections",
+   "location": "Gurugram, Bengaluru",
+   "url": "https://example.com/lumen/x9",
+   "posted": "2026-11-26T19:50:13.882356+00:00",
+   "source": "Ashby",
+   "id": "ab-lumen-x9",
+   "age_days": 20,
+   "score": 72,
+   "why": [
+    "Product role",
+    "Location fits",
+    "Mentions machine learning, lending, credit, risk, compliance"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Lending, credit and collections; machine learning risk models; compliance."
+  }
+ ]
+}

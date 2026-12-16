@@ -1,0 +1,15 @@
+{
+  "_readme": "What a good match looks like. Edit this for your own search. Matching is case-insensitive.",
+  "title_include": ["product manager", "product owner", "product lead", "head of product", "group product", "principal product", "director of product", "director, product", "vp product", "vp, product"],
+  "title_exclude": ["associate product manager", "apm", "intern", "product marketing", "product designer", "product analyst", "project manager", "program manager", "technical product support"],
+  "seniority_bonus": ["senior", "sr.", "sr ", "lead", "principal", "staff", "group", "head", "director"],
+  "locations_ok": ["bengaluru", "bangalore", "karnataka", "india", "remote - india", "remote, india", "remote (india)"],
+  "locations_maybe": ["remote", "anywhere", "apac", "asia"],
+  "keywords": {
+    "payments": 4, "upi": 4, "lending": 3, "credit": 3, "broking": 4, "brokerage": 3, "trading": 3, "wealth": 3, "investments": 3, "mutual fund": 3,
+    "kyc": 3, "onboarding": 3, "fintech": 3, "banking": 3, "fraud": 3, "risk": 2, "collections": 2, "compliance": 2,
+    "ai": 2, "machine learning": 3, "llm": 3, "genai": 3, "agentic": 3, "evals": 2, "personalisation": 2, "personalization": 2, "recommendation": 2,
+    "growth": 2, "b2c": 2, "consumer": 2, "platform": 1, "api": 1, "experimentation": 2, "a/b": 2, "metrics": 1, "0 to 1": 2, "0-1": 2
+  },
+  "min_score_to_show": 40
+}

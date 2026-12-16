@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Radar: product roles from company job boards, scored every morning</title>
+<meta name="description" content="Pulls open roles from public company job boards (Greenhouse, Lever, Ashby) every morning, scores them against a profile, and shows the best matches first.">
+<link rel="stylesheet" href="labs.css">
+<style>
+.job{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px;display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:14px;align-items:start}
+.job.hidden{opacity:.45}
+.ring{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font:700 17px var(--serif)}
+.job h3{font-family:var(--sans);font-size:16.5px;margin:0 0 2px}
+.job h3 a{color:var(--ink);text-decoration:none}.job h3 a:hover{color:var(--accent)}
+.job .co{color:var(--muted);font-size:14.5px}
+.job .why{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.job .acts{display:flex;flex-direction:column;gap:6px}
+.job .acts button{min-height:34px;padding:4px 10px;font-size:14px}
+.job .acts button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.snip{font-size:13.5px;color:var(--muted);margin-top:6px}
+@media(max-width:640px){.job{grid-template-columns:48px minmax(0,1fr)}.job .acts{grid-column:1 / -1;flex-direction:row;flex-wrap:wrap}.ring{width:46px;height:46px;font-size:15px}}
+.filters{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:end}
+@media(max-width:900px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<header class="app"><div class="wrap">
+  <div class="brand"><b>Job Radar</b><span>product roles from company job boards, scored every morning</span></div>
+  <nav role="tablist">
+    <button class="tabbtn" role="tab" data-v="roles" aria-selected="true">Roles</button>
+    <button class="tabbtn" role="tab" data-v="saved" aria-selected="false">Saved <span id="savedN"></span></button>
+    <button class="tabbtn" role="tab" data-v="boards" aria-selected="false">Boards</button>
+    <button class="tabbtn" role="tab" data-v="how" aria-selected="false">How it works</button>
+  </nav>
+</div></header>
+<main class="wrap">
+  <p class="note" id="dataNote" hidden></p>
+  <div class="grid g4 kpis" id="kpis" style="margin-bottom:14px"></div>
+
+  <section id="v-roles">
+    <div class="card filters">
+      <div><label class="f" for="minScore">Minimum score: <b id="minOut"></b></label><input type="range" id="minScore" min="40" max="100" step="5" value="60" style="width:100%"></div>
+      <div><label class="f" for="company">Company</label><select id="company"></select></div>
+      <div><label class="f" for="q">Search</label><input type="text" id="q" placeholder="payments, lending, AI…"></div>
+      <div><label class="f" for="sort">Sort</label><select id="sort"><option value="score">Best match</option><option value="new">Newest</option></select></div>
+      <div><label class="row small" style="flex-wrap:nowrap"><input type="checkbox" id="newOnly"> New since my last visit</label><label class="row small" style="flex-wrap:nowrap"><input type="checkbox" id="showHidden"> Show hidden</label></div>
+    </div>
+    <div class="row" style="justify-content:space-between;margin:14px 0 8px"><h2 id="count"></h2><div class="row"><label class="btn" for="localIn">Add my email alerts</label><input type="file" id="localIn" accept=".json" hidden><button class="btn" id="csv">Download CSV</button></div></div>
+    <div id="list"></div>
+  </section>
+
+  <section id="v-saved" hidden><h2>Saved roles</h2><p class="small muted">Mark where you are with each one. This stays in your browser.</p><div class="scroll"><table id="savedTable"></table></div></section>
+
+  <section id="v-boards" hidden><div class="card"><h2>Job boards checked</h2><p class="small muted" id="genAt"></p><div class="scroll"><table id="boards"></table></div><p class="small muted">Add companies in <code>config/companies.json</code>. Any company whose careers page runs on Greenhouse, Lever or Ashby works; the board name is in its careers URL.</p></div></section>
+
+  <section id="v-how" hidden><div class="grid g2">
+    <div class="card"><h2>How a role gets its score</h2><table>
+      <tr><th>Part</th><th class="num">Points</th><th>Rule</th></tr>
+      <tr><td>Product role</td><td class="num">35</td><td>Title says product manager, owner or lead, and isn't APM, intern, marketing, design or analyst</td></tr>
+      <tr><td>Seniority</td><td class="num">15</td><td>Senior, lead, principal, staff, group, head or director</td></tr>
+      <tr><td>Location</td><td class="num">15</td><td>Bengaluru or India (7 for remote or unclear)</td></tr>
+      <tr><td>Domain words</td><td class="num">up to 30</td><td>Payments, UPI, lending, broking, KYC, fraud, AI/LLM, growth… weighted, in the title and description</td></tr>
+      <tr><td>Freshness</td><td class="num">5</td><td>Posted in the last 7 days</td></tr>
+    </table><p class="small muted">All weights live in <code>config/profile.json</code>, so anyone can tune Job Radar to their own search.</p></div>
+    <div class="card"><h2>Where roles come from</h2><ul>
+      <li><b>Company job boards</b> on Greenhouse, Lever and Ashby, through the public APIs these providers publish for job listings. A GitHub Action refreshes them every morning.</li>
+      <li><b>Your own email alerts</b> (LinkedIn, Naukri and others), read on your computer by <code>radar/gmail_alerts.py</code> with read-only Gmail access, then added here.</li>
+      <li>No scraping, no sign-ins, no auto-apply. You decide and apply yourself.</li>
+    </ul></div>
+  </div></section>
+</main>
+<footer class="app"><div class="wrap">Job Radar by <a href="https://vectoromega99.github.io">Supratim Pal</a>, built with Claude. Open source on <a href="https://github.com/VectorOmega99/job-radar">GitHub</a>. Listings link to each company's own careers page.</div></footer>
+<script src="app.js"></script>
+</body>
+</html>

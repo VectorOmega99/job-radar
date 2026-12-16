@@ -1,0 +1,5 @@
+data/local-jobs.json
+radar/credentials.json
+radar/token.json
+__pycache__/
+.DS_Store

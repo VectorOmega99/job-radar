@@ -1,0 +1,12 @@
+{
+  "_readme": "Company job boards to watch. ats is greenhouse, lever or ashby; board is the name in the board's URL (boards.greenhouse.io/<board>, jobs.lever.co/<board>, jobs.ashbyhq.com/<board>). Add or remove freely; a board that fails is reported and skipped.",
+  "companies": [
+    {"name": "CRED", "ats": "lever", "board": "cred"},
+    {"name": "Meesho", "ats": "lever", "board": "meesho"},
+    {"name": "Zeta", "ats": "lever", "board": "zeta"},
+    {"name": "Groww", "ats": "greenhouse", "board": "groww"},
+    {"name": "Stripe", "ats": "greenhouse", "board": "stripe"},
+    {"name": "Coinbase", "ats": "greenhouse", "board": "coinbase"},
+    {"name": "Ramp", "ats": "ashby", "board": "ramp"}
+  ]
+}
