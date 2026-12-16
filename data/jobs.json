@@ -1,0 +1,642 @@
+{
+ "meta": {
+  "generated": "2026-12-16T19:56:56+00:00",
+  "companies": [
+   {
+    "company": "CRED",
+    "ats": "lever",
+    "ok": true,
+    "postings": 9,
+    "matched": 0
+   },
+   {
+    "company": "Meesho",
+    "ats": "lever",
+    "ok": true,
+    "postings": 64,
+    "matched": 3
+   },
+   {
+    "company": "Zeta",
+    "ats": "lever",
+    "ok": true,
+    "postings": 32,
+    "matched": 0
+   },
+   {
+    "company": "Groww",
+    "ats": "greenhouse",
+    "ok": true,
+    "postings": 10,
+    "matched": 0
+   },
+   {
+    "company": "Stripe",
+    "ats": "greenhouse",
+    "ok": true,
+    "postings": 738,
+    "matched": 16
+   },
+   {
+    "company": "Coinbase",
+    "ats": "greenhouse",
+    "ok": true,
+    "postings": 223,
+    "matched": 12
+   },
+   {
+    "company": "Ramp",
+    "ats": "ashby",
+    "ok": true,
+    "postings": 184,
+    "matched": 0
+   }
+  ],
+  "total": 30,
+  "new": 30
+ },
+ "jobs": [
+  {
+   "company": "Coinbase",
+   "title": "Senior Product Manager - International",
+   "location": "Remote - India",
+   "url": "https://www.coinbase.com/careers/positions/8437953?gh_jid=8437953",
+   "posted": "2026-12-07T10:42:38+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8437953",
+   "age_days": 9,
+   "score": 95,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Location fits",
+    "Mentions upi, payments, trading, onboarding, fintech"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Senior Product Manager, Payments & TRUST Network",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8360386?gh_jid=8360386",
+   "posted": "2026-11-06T22:01:40+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8360386",
+   "age_days": 39,
+   "score": 87,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, fintech, risk, growth, consumer"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Senior Product Manager, Risk",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8348406?gh_jid=8348406",
+   "posted": "2026-11-03T17:17:23+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8348406",
+   "age_days": 43,
+   "score": 87,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, fraud, fintech, risk, experimentation"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Senior Product Manager, Simple Trading",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607",
+   "posted": "2026-11-10T20:38:00+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8374607",
+   "age_days": 35,
+   "score": 82,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions trading, fintech, experimentation, consumer, compliance"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Stripe",
+   "title": "Staff Product Manager, Risk",
+   "location": "Toronto, Canada",
+   "url": "https://stripe.com/jobs/search?gh_jid=8331852",
+   "posted": "2026-10-28T19:58:01+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8331852",
+   "age_days": 48,
+   "score": 77,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Mentions payments, machine learning, fraud, credit, risk"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  },
+  {
+   "company": "Meesho",
+   "title": "Product Manager II - Voice AI",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+   "posted": "2026-12-10T07:12:10.597000+00:00",
+   "source": "Lever",
+   "id": "lv-meesho-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
+   "age_days": 6,
+   "score": 76,
+   "why": [
+    "Product role",
+    "Location fits",
+    "Posted this week",
+    "Mentions genai, growth, experimentation, consumer, ai"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "About the Team\n \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because o"
+  },
+  {
+   "company": "Stripe",
+   "title": "Staff Product Manager, Foundation Pillar",
+   "location": "SF, SEA, NY, Remote-US ",
+   "url": "https://stripe.com/jobs/search?gh_jid=8381041",
+   "posted": "2026-11-11T20:42:45+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8381041",
+   "age_days": 34,
+   "score": 75,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, onboarding, growth, ai, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe&nbsp; Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an un"
+  },
+  {
+   "company": "Stripe",
+   "title": "Staff Product Manager, Infrastructure",
+   "location": "US-Seattle, US-Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8165265",
+   "posted": "2026-11-19T20:03:38+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8165265",
+   "age_days": 26,
+   "score": 75,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, agentic, growth, platform, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  },
+  {
+   "company": "Stripe",
+   "title": "Staff Product Manager, Experimental Projects",
+   "location": "San Francisco, New York, Seattle, US - Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8422270",
+   "posted": "2026-12-01T14:58:01+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8422270",
+   "age_days": 15,
+   "score": 74,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, growth, experimentation, ai, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpr"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Payments Infrastructure Product Manager",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8356838?gh_jid=8356838",
+   "posted": "2026-11-05T23:23:23+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8356838",
+   "age_days": 40,
+   "score": 72,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions payments, fintech, credit, risk, growth"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Senior Product Manager, Workforce Management",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
+   "posted": "2026-11-25T00:03:24+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8415721",
+   "age_days": 21,
+   "score": 72,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions agentic, risk, compliance, ai, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Lead, Support Experience",
+   "location": "US - East Coast, New York, US - Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8332341",
+   "posted": "2026-11-23T15:48:01+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8332341",
+   "age_days": 23,
+   "score": 70,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, growth, ai, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Group Product Manager, AI Foundations",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8351165?gh_jid=8351165",
+   "posted": "2026-11-06T00:37:27+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8351165",
+   "age_days": 40,
+   "score": 70,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions llm, compliance, ai, platform, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Lead, Authorization Boost",
+   "location": "New York, Seattle, San Francisco, US - Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447249",
+   "posted": "2026-12-04T19:44:20+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8447249",
+   "age_days": 12,
+   "score": 69,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions payments, fraud, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Lead, Payments",
+   "location": "Singapore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8328114",
+   "posted": "2026-11-17T07:58:28+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8328114",
+   "age_days": 29,
+   "score": 68,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Mentions payments, investments, risk, growth, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Radar",
+   "location": "San Francisco, Seattle, New York, US - Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8301646",
+   "posted": "2026-10-21T14:57:13+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8301646",
+   "age_days": 56,
+   "score": 68,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions payments, onboarding, machine learning, fraud, risk"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "About the team Radar helps businesses prevent fraud and abuse without getting in the way of legitimate customers. We combine machine learning powered by Stripe’s global network with intuitive dashboard experiences and developer APIs, to give our users comprehensive controls and insights to protect their business against threats ranging from payment fraud and card testing to bot and free trial abus"
+  },
+  {
+   "company": "Meesho",
+   "title": "Product Manager II - Commerce (Kirana Club)",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+   "posted": "2026-11-18T13:57:31.965000+00:00",
+   "source": "Lever",
+   "id": "lv-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
+   "age_days": 28,
+   "score": 65,
+   "why": [
+    "Product role",
+    "Location fits",
+    "Mentions fintech, growth, consumer, ai, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "About the role\nYou will own critical retailer-commerce journeys on Kirana Club, from product discovery and decision-making to checkout and repeat purchase. Your first and most important mandate will be to improve retailer activation—moving retailers from their first to fourth delivered order. This is an ambiguous, cross-functional problem spanning product experience, assortment, pricing, trust, fu"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Consumer Bank Network",
+   "location": "SF, SEA, NYC, Chicago, Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384438",
+   "posted": "2026-11-12T22:27:06+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8384438",
+   "age_days": 33,
+   "score": 65,
+   "why": [
+    "Product role",
+    "Mentions payments, onboarding, machine learning, fintech, risk"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprec"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Payment Methods, EMEA",
+   "location": "London",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
+   "posted": "2026-11-20T19:52:23+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8384780",
+   "age_days": 26,
+   "score": 65,
+   "why": [
+    "Product role",
+    "Mentions upi, payments, investments, credit, agentic"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprece",
+   "other_locations": [
+    "Dublin"
+   ]
+  },
+  {
+   "company": "Meesho",
+   "title": "Product Manager I",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/1c0052a9-6664-4602-9aad-0e250d9c0980",
+   "posted": "2026-11-03T11:09:49.594000+00:00",
+   "source": "Lever",
+   "id": "lv-meesho-1c0052a9-6664-4602-9aad-0e250d9c0980",
+   "age_days": 43,
+   "score": 64,
+   "why": [
+    "Product role",
+    "Location fits",
+    "Mentions growth, experimentation, consumer, a/b, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "About the Team \n \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because "
+  },
+  {
+   "company": "Coinbase",
+   "title": "Product Manager II, Payment Experiences",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8356842?gh_jid=8356842",
+   "posted": "2026-11-06T01:06:49+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8356842",
+   "age_days": 40,
+   "score": 64,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions payments, fintech, credit, compliance, ai"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Product Manager II, Wallets and DeFi",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8311341?gh_jid=8311341",
+   "posted": "2026-10-26T15:08:28+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8311341",
+   "age_days": 51,
+   "score": 64,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions lending, fintech, risk, compliance, ai"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Staff Product Manager, Social Support",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
+   "posted": "2026-11-30T22:40:36+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8031207",
+   "age_days": 15,
+   "score": 64,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Remote or unclear location",
+    "Mentions consumer, ai, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Stripe",
+   "title": "Staff Product Manager, Custom Objects",
+   "location": "San Francisco, California",
+   "url": "https://stripe.com/jobs/search?gh_jid=8315951",
+   "posted": "2026-11-12T20:19:08+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8315951",
+   "age_days": 33,
+   "score": 59,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Mentions payments, platform, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Radar - Fraud and Abuse Prevention",
+   "location": "San Francisco, Seattle, New York, US-Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8306158",
+   "posted": "2026-10-21T14:57:56+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8306158",
+   "age_days": 56,
+   "score": 57,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions machine learning, fraud, risk, metrics, api"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "About the team Radar helps businesses prevent fraud and abuse without getting in the way of legitimate customers. We combine machine learning powered by Stripe’s global network with intuitive dashboard experiences and developer APIs, to give our users comprehensive controls and insights to protect their business against threats ranging from payment fraud and card testing to bot and free trial abus"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Product Manager II, Prime Onchain",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8396806?gh_jid=8396806",
+   "posted": "2026-11-24T19:00:32+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8396806",
+   "age_days": 22,
+   "score": 57,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions lending, investments, compliance, ai"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Stripe Business Network",
+   "location": "NYC, SSF, SEA, Chicago, Toronto, US-Remote",
+   "url": "https://stripe.com/jobs/search?gh_jid=8414351",
+   "posted": "2026-11-24T16:41:54+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8414351",
+   "age_days": 22,
+   "score": 54,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions payments, ai, platform, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world's largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprec"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Financial Connections",
+   "location": "SSF, Seattle, NYC, Chicago, Toronto",
+   "url": "https://stripe.com/jobs/search?gh_jid=8384434",
+   "posted": "2026-11-17T19:23:05+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8384434",
+   "age_days": 29,
+   "score": 53,
+   "why": [
+    "Product role",
+    "Mentions payments, fintech, consumer, ai, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups, use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprec"
+  },
+  {
+   "company": "Coinbase",
+   "title": "Product Manager II, FP&A",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8318557?gh_jid=8318557",
+   "posted": "2026-10-28T16:42:11+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8318557",
+   "age_days": 49,
+   "score": 52,
+   "why": [
+    "Product role",
+    "Remote or unclear location",
+    "Mentions investments, ai, platform, metrics"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
+   "company": "Stripe",
+   "title": "Product Manager, Card Networks",
+   "location": "Singapore",
+   "url": "https://stripe.com/jobs/search?gh_jid=8199593",
+   "posted": "2026-11-17T04:48:34+00:00",
+   "source": "Greenhouse",
+   "id": "gh-stripe-8199593",
+   "age_days": 29,
+   "score": 47,
+   "why": [
+    "Product role",
+    "Mentions payments, credit, platform"
+   ],
+   "first_seen": "2026-12-16",
+   "new": true,
+   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
+  }
+ ]
+}
