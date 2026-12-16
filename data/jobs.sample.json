@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-16T19:50:13+00:00",
+  "generated": "2026-12-16T19:58:21+00:00",
   "companies": [
    {
     "company": "Acme Pay (fictional)",
@@ -40,7 +40,7 @@
    "title": "Senior Product Manager, UPI Payments",
    "location": "Bengaluru, India",
    "url": "https://example.com/acmepay/1",
-   "posted": "2026-12-14T19:50:13.882356+00:00",
+   "posted": "2026-12-14T19:58:21.581691+00:00",
    "source": "Greenhouse",
    "id": "gh-acmepay-1",
    "age_days": 2,
@@ -64,7 +64,7 @@
    "title": "Lead Product Manager - Wealth & Mutual Funds",
    "location": "Remote - India",
    "url": "https://example.com/northwind/a1",
-   "posted": "2026-12-11T19:50:13.882000+00:00",
+   "posted": "2026-12-11T19:58:21.581000+00:00",
    "source": "Lever",
    "id": "lv-northwind-a1",
    "age_days": 5,
@@ -85,7 +85,7 @@
    "title": "Group Product Manager, AI Platform",
    "location": "Singapore (Remote)",
    "url": "https://example.com/lumen/x10",
-   "posted": "2026-12-10T19:50:13.882356+00:00",
+   "posted": "2026-12-10T19:58:21.581691+00:00",
    "source": "Ashby",
    "id": "ab-lumen-x10",
    "age_days": 6,
@@ -106,7 +106,7 @@
    "title": "Product Manager, Credit Risk & Collections",
    "location": "Gurugram, Bengaluru",
    "url": "https://example.com/lumen/x9",
-   "posted": "2026-11-26T19:50:13.882356+00:00",
+   "posted": "2026-11-26T19:58:21.581691+00:00",
    "source": "Ashby",
    "id": "ab-lumen-x9",
    "age_days": 20,

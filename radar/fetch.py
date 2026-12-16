@@ -102,6 +102,8 @@ def score(job: dict, prof: dict, now: datetime):
         s += 15; why.append("Senior level")
     if any(w in loc for w in prof["locations_ok"]):
         s += 15; why.append("Location fits")
+    elif any(w in loc for w in prof.get("locations_elsewhere", [])):
+        s -= 25; why.append("Based outside your locations")
     elif any(w in loc for w in prof["locations_maybe"]) or not loc:
         s += 7; why.append("Remote or unclear location")
     hits = sorted(((w, kw) for kw, w in prof["keywords"].items() if has(body, kw)), reverse=True)
@@ -112,7 +114,7 @@ def score(job: dict, prof: dict, now: datetime):
         if age <= 7:
             s += 5; why.append("Posted this week")
         job["age_days"] = age
-    return round(min(100, s)), why + ([f"Mentions {', '.join(k for _, k in hits[:5])}"] if hits else [])
+    return round(max(0, min(100, s))), why + ([f"Mentions {', '.join(k for _, k in hits[:5])}"] if hits else [])
 
 
 def main() -> int:
