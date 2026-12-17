@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-16T19:58:30+00:00",
+  "generated": "2026-12-17T00:36:56+00:00",
   "companies": [
    {
     "company": "CRED",
@@ -41,19 +41,19 @@
     "company": "Coinbase",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 223,
+    "postings": 224,
     "matched": 6
    },
    {
     "company": "Ramp",
     "ats": "ashby",
     "ok": true,
-    "postings": 184,
+    "postings": 186,
     "matched": 0
    }
   ],
   "total": 17,
-  "new": 0
+  "new": 1
  },
  "jobs": [
   {
@@ -161,7 +161,7 @@
    "posted": "2026-11-06T22:01:40+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8360386",
-   "age_days": 39,
+   "age_days": 40,
    "score": 55,
    "why": [
     "Product role",
@@ -221,7 +221,7 @@
    "posted": "2026-11-10T20:38:00+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8374607",
-   "age_days": 35,
+   "age_days": 36,
    "score": 50,
    "why": [
     "Product role",
@@ -259,7 +259,7 @@
    "posted": "2026-11-11T20:42:45+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8381041",
-   "age_days": 34,
+   "age_days": 35,
    "score": 43,
    "why": [
     "Product role",
@@ -279,7 +279,7 @@
    "posted": "2026-11-19T20:03:38+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8165265",
-   "age_days": 26,
+   "age_days": 27,
    "score": 43,
    "why": [
     "Product role",
@@ -319,7 +319,7 @@
    "posted": "2026-11-12T22:27:06+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384438",
-   "age_days": 33,
+   "age_days": 34,
    "score": 40,
    "why": [
     "Product role",
@@ -333,11 +333,11 @@
   {
    "company": "Stripe",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T19:52:23+00:00",
+   "location": "Dublin",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T19:53:56+00:00",
    "source": "Greenhouse",
-   "id": "gh-stripe-8384780",
+   "id": "gh-stripe-8406995",
    "age_days": 26,
    "score": 40,
    "why": [
@@ -345,11 +345,11 @@
     "Based outside your locations",
     "Mentions upi, payments, investments, credit, agentic"
    ],
-   "first_seen": "2026-12-16",
-   "new": false,
+   "first_seen": "2026-12-17",
+   "new": true,
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprece",
    "other_locations": [
-    "Dublin"
+    "London"
    ]
   },
   {
@@ -360,7 +360,7 @@
    "posted": "2026-11-05T23:23:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8356838",
-   "age_days": 40,
+   "age_days": 41,
    "score": 40,
    "why": [
     "Product role",
@@ -379,7 +379,7 @@
    "posted": "2026-11-25T00:03:24+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8415721",
-   "age_days": 21,
+   "age_days": 22,
    "score": 40,
    "why": [
     "Product role",
