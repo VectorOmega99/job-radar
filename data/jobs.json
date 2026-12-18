@@ -1,19 +1,19 @@
 {
  "meta": {
-  "generated": "2026-12-17T00:36:56+00:00",
+  "generated": "2026-12-18T00:37:08+00:00",
   "companies": [
    {
     "company": "CRED",
     "ats": "lever",
     "ok": true,
-    "postings": 9,
+    "postings": 13,
     "matched": 0
    },
    {
     "company": "Meesho",
     "ats": "lever",
     "ok": true,
-    "postings": 64,
+    "postings": 63,
     "matched": 3
    },
    {
@@ -27,33 +27,33 @@
     "company": "Groww",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 10,
+    "postings": 11,
     "matched": 0
    },
    {
     "company": "Stripe",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 738,
+    "postings": 742,
     "matched": 9
    },
    {
     "company": "Coinbase",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 224,
-    "matched": 6
+    "postings": 223,
+    "matched": 7
    },
    {
     "company": "Ramp",
     "ats": "ashby",
     "ok": true,
-    "postings": 186,
+    "postings": 183,
     "matched": 0
    }
   ],
-  "total": 17,
-  "new": 1
+  "total": 18,
+  "new": 3
  },
  "jobs": [
   {
@@ -64,7 +64,7 @@
    "posted": "2026-12-07T10:42:38+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8437953",
-   "age_days": 9,
+   "age_days": 10,
    "score": 95,
    "why": [
     "Product role",
@@ -78,23 +78,23 @@
   },
   {
    "company": "Meesho",
-   "title": "Product Manager II - Voice AI",
+   "title": "Product Manager II",
    "location": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
-   "posted": "2026-12-10T07:12:10.597000+00:00",
+   "url": "https://jobs.lever.co/meesho/e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+   "posted": "2026-12-14T11:01:00.342000+00:00",
    "source": "Lever",
-   "id": "lv-meesho-b7a70580-e63c-4ea2-a6eb-d3a7053a86a6",
-   "age_days": 6,
-   "score": 76,
+   "id": "lv-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
+   "age_days": 3,
+   "score": 68,
    "why": [
     "Product role",
     "Location fits",
     "Posted this week",
-    "Mentions genai, growth, experimentation, consumer, ai"
+    "Mentions growth, experimentation, consumer, a/b, metrics"
    ],
-   "first_seen": "2026-12-16",
-   "new": false,
-   "snippet": "About the Team\n \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because o"
+   "first_seen": "2026-12-18",
+   "new": true,
+   "snippet": "About the Team \n \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because "
   },
   {
    "company": "Stripe",
@@ -104,7 +104,7 @@
    "posted": "2026-11-17T07:58:28+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8328114",
-   "age_days": 29,
+   "age_days": 30,
    "score": 68,
    "why": [
     "Product role",
@@ -123,7 +123,7 @@
    "posted": "2026-11-18T13:57:31.965000+00:00",
    "source": "Lever",
    "id": "lv-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "age_days": 28,
+   "age_days": 29,
    "score": 65,
    "why": [
     "Product role",
@@ -138,19 +138,19 @@
    "company": "Meesho",
    "title": "Product Manager I",
    "location": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/1c0052a9-6664-4602-9aad-0e250d9c0980",
-   "posted": "2026-11-03T11:09:49.594000+00:00",
+   "url": "https://jobs.lever.co/meesho/53005159-4003-4df0-b8ae-9b4455eaf41f",
+   "posted": "2026-11-02T09:23:55.349000+00:00",
    "source": "Lever",
-   "id": "lv-meesho-1c0052a9-6664-4602-9aad-0e250d9c0980",
-   "age_days": 43,
+   "id": "lv-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
+   "age_days": 45,
    "score": 64,
    "why": [
     "Product role",
     "Location fits",
     "Mentions growth, experimentation, consumer, a/b, metrics"
    ],
-   "first_seen": "2026-12-16",
-   "new": false,
+   "first_seen": "2026-12-18",
+   "new": true,
    "snippet": "About the Team \n \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because "
   },
   {
@@ -161,7 +161,7 @@
    "posted": "2026-11-06T22:01:40+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8360386",
-   "age_days": 40,
+   "age_days": 41,
    "score": 55,
    "why": [
     "Product role",
@@ -181,7 +181,7 @@
    "posted": "2026-11-03T17:17:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8348406",
-   "age_days": 43,
+   "age_days": 44,
    "score": 55,
    "why": [
     "Product role",
@@ -201,7 +201,7 @@
    "posted": "2026-10-28T19:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8331852",
-   "age_days": 49,
+   "age_days": 50,
    "score": 52,
    "why": [
     "Product role",
@@ -221,7 +221,7 @@
    "posted": "2026-11-10T20:38:00+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8374607",
-   "age_days": 36,
+   "age_days": 37,
    "score": 50,
    "why": [
     "Product role",
@@ -241,7 +241,7 @@
    "posted": "2026-11-17T04:48:34+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8199593",
-   "age_days": 29,
+   "age_days": 30,
    "score": 47,
    "why": [
     "Product role",
@@ -252,6 +252,27 @@
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
   },
   {
+   "company": "Coinbase",
+   "title": "Senior Product Manager, Derivatives",
+   "location": "Remote - USA",
+   "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
+   "posted": "2026-12-17T18:02:43+00:00",
+   "source": "Greenhouse",
+   "id": "gh-coinbase-8498908",
+   "age_days": 0,
+   "score": 46,
+   "why": [
+    "Product role",
+    "Senior level",
+    "Based outside your locations",
+    "Posted this week",
+    "Mentions brokerage, risk, compliance, ai, platform"
+   ],
+   "first_seen": "2026-12-18",
+   "new": true,
+   "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
+  },
+  {
    "company": "Stripe",
    "title": "Staff Product Manager, Foundation Pillar",
    "location": "SF, SEA, NY, Remote-US ",
@@ -259,7 +280,7 @@
    "posted": "2026-11-11T20:42:45+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8381041",
-   "age_days": 35,
+   "age_days": 36,
    "score": 43,
    "why": [
     "Product role",
@@ -279,7 +300,7 @@
    "posted": "2026-11-19T20:03:38+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8165265",
-   "age_days": 27,
+   "age_days": 28,
    "score": 43,
    "why": [
     "Product role",
@@ -299,7 +320,7 @@
    "posted": "2026-12-01T14:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8422270",
-   "age_days": 15,
+   "age_days": 16,
    "score": 42,
    "why": [
     "Product role",
@@ -319,7 +340,7 @@
    "posted": "2026-11-12T22:27:06+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384438",
-   "age_days": 34,
+   "age_days": 35,
    "score": 40,
    "why": [
     "Product role",
@@ -338,7 +359,7 @@
    "posted": "2026-11-20T19:53:56+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8406995",
-   "age_days": 26,
+   "age_days": 27,
    "score": 40,
    "why": [
     "Product role",
@@ -346,7 +367,7 @@
     "Mentions upi, payments, investments, credit, agentic"
    ],
    "first_seen": "2026-12-17",
-   "new": true,
+   "new": false,
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprece",
    "other_locations": [
     "London"
@@ -360,7 +381,7 @@
    "posted": "2026-11-05T23:23:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8356838",
-   "age_days": 41,
+   "age_days": 42,
    "score": 40,
    "why": [
     "Product role",
@@ -379,7 +400,7 @@
    "posted": "2026-11-25T00:03:24+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8415721",
-   "age_days": 22,
+   "age_days": 23,
    "score": 40,
    "why": [
     "Product role",
