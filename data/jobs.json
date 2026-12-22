@@ -1,26 +1,26 @@
 {
  "meta": {
-  "generated": "2026-12-21T05:44:18+00:00",
+  "generated": "2026-12-22T06:46:35+00:00",
   "companies": [
    {
     "company": "CRED",
     "ats": "lever",
     "ok": true,
-    "postings": 16,
+    "postings": 15,
     "matched": 0
    },
    {
     "company": "Meesho",
     "ats": "lever",
     "ok": true,
-    "postings": 63,
+    "postings": 62,
     "matched": 3
    },
    {
     "company": "Zeta",
     "ats": "lever",
     "ok": true,
-    "postings": 32,
+    "postings": 30,
     "matched": 0
    },
    {
@@ -34,26 +34,26 @@
     "company": "Stripe",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 738,
+    "postings": 730,
     "matched": 10
    },
    {
     "company": "Coinbase",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 221,
+    "postings": 219,
     "matched": 7
    },
    {
     "company": "Ramp",
     "ats": "ashby",
     "ok": true,
-    "postings": 183,
+    "postings": 181,
     "matched": 0
    }
   ],
   "total": 19,
-  "new": 0
+  "new": 1
  },
  "jobs": [
   {
@@ -64,7 +64,7 @@
    "posted": "2026-12-07T10:42:38+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8437953",
-   "age_days": 13,
+   "age_days": 14,
    "score": 95,
    "why": [
     "Product role",
@@ -84,7 +84,7 @@
    "posted": "2026-12-14T11:01:00.342000+00:00",
    "source": "Lever",
    "id": "lv-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
-   "age_days": 6,
+   "age_days": 7,
    "score": 68,
    "why": [
     "Product role",
@@ -104,7 +104,7 @@
    "posted": "2026-11-17T07:58:28+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8328114",
-   "age_days": 33,
+   "age_days": 34,
    "score": 68,
    "why": [
     "Product role",
@@ -123,7 +123,7 @@
    "posted": "2026-11-18T13:57:31.965000+00:00",
    "source": "Lever",
    "id": "lv-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "age_days": 32,
+   "age_days": 33,
    "score": 65,
    "why": [
     "Product role",
@@ -142,7 +142,7 @@
    "posted": "2026-11-02T09:23:55.349000+00:00",
    "source": "Lever",
    "id": "lv-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
-   "age_days": 48,
+   "age_days": 49,
    "score": 64,
    "why": [
     "Product role",
@@ -161,7 +161,7 @@
    "posted": "2026-11-06T22:01:40+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8360386",
-   "age_days": 44,
+   "age_days": 45,
    "score": 55,
    "why": [
     "Product role",
@@ -181,7 +181,7 @@
    "posted": "2026-11-03T17:17:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8348406",
-   "age_days": 47,
+   "age_days": 48,
    "score": 55,
    "why": [
     "Product role",
@@ -201,7 +201,7 @@
    "posted": "2026-10-28T19:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8331852",
-   "age_days": 53,
+   "age_days": 54,
    "score": 52,
    "why": [
     "Product role",
@@ -221,7 +221,7 @@
    "posted": "2026-11-10T20:38:00+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8374607",
-   "age_days": 40,
+   "age_days": 41,
    "score": 50,
    "why": [
     "Product role",
@@ -241,7 +241,7 @@
    "posted": "2026-11-17T04:48:34+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8199593",
-   "age_days": 34,
+   "age_days": 35,
    "score": 47,
    "why": [
     "Product role",
@@ -259,7 +259,7 @@
    "posted": "2026-12-17T18:02:43+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8498908",
-   "age_days": 3,
+   "age_days": 4,
    "score": 46,
    "why": [
     "Product role",
@@ -280,7 +280,7 @@
    "posted": "2026-11-11T20:42:45+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8381041",
-   "age_days": 39,
+   "age_days": 40,
    "score": 43,
    "why": [
     "Product role",
@@ -300,7 +300,7 @@
    "posted": "2026-11-19T20:03:38+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8165265",
-   "age_days": 31,
+   "age_days": 32,
    "score": 43,
    "why": [
     "Product role",
@@ -320,7 +320,7 @@
    "posted": "2026-12-01T14:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8422270",
-   "age_days": 19,
+   "age_days": 20,
    "score": 42,
    "why": [
     "Product role",
@@ -340,7 +340,7 @@
    "posted": "2026-12-18T18:34:08+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8477061",
-   "age_days": 2,
+   "age_days": 3,
    "score": 40,
    "why": [
     "Product role",
@@ -361,7 +361,7 @@
    "posted": "2026-11-12T22:27:06+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384438",
-   "age_days": 38,
+   "age_days": 39,
    "score": 40,
    "why": [
     "Product role",
@@ -375,23 +375,23 @@
   {
    "company": "Stripe",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T19:52:23+00:00",
+   "location": "Dublin",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T19:53:56+00:00",
    "source": "Greenhouse",
-   "id": "gh-stripe-8384780",
-   "age_days": 30,
+   "id": "gh-stripe-8406995",
+   "age_days": 31,
    "score": 40,
    "why": [
     "Product role",
     "Based outside your locations",
     "Mentions upi, payments, investments, credit, agentic"
    ],
-   "first_seen": "2026-12-19",
-   "new": false,
+   "first_seen": "2026-12-22",
+   "new": true,
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprece",
    "other_locations": [
-    "Dublin"
+    "London"
    ]
   },
   {
@@ -402,7 +402,7 @@
    "posted": "2026-11-05T23:23:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8356838",
-   "age_days": 45,
+   "age_days": 46,
    "score": 40,
    "why": [
     "Product role",
@@ -421,7 +421,7 @@
    "posted": "2026-11-25T00:03:24+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8415721",
-   "age_days": 26,
+   "age_days": 27,
    "score": 40,
    "why": [
     "Product role",
