@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-27T05:50:08+00:00",
+  "generated": "2026-12-28T06:42:59+00:00",
   "companies": [
    {
     "company": "CRED",
@@ -13,7 +13,7 @@
     "company": "Meesho",
     "ats": "lever",
     "ok": true,
-    "postings": 63,
+    "postings": 60,
     "matched": 5
    },
    {
@@ -34,7 +34,7 @@
     "company": "Stripe",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 721,
+    "postings": 722,
     "matched": 9
    },
    {
@@ -64,7 +64,7 @@
    "posted": "2026-12-24T07:58:58.854000+00:00",
    "source": "Lever",
    "id": "lv-zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
-   "age_days": 2,
+   "age_days": 3,
    "score": 100,
    "why": [
     "Product role",
@@ -85,7 +85,7 @@
    "posted": "2026-12-07T10:42:38+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8437953",
-   "age_days": 19,
+   "age_days": 20,
    "score": 95,
    "why": [
     "Product role",
@@ -105,7 +105,7 @@
    "posted": "2026-12-24T07:25:26.436000+00:00",
    "source": "Lever",
    "id": "lv-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
-   "age_days": 2,
+   "age_days": 3,
    "score": 68,
    "why": [
     "Product role",
@@ -125,7 +125,7 @@
    "posted": "2026-11-17T07:58:28+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8328114",
-   "age_days": 39,
+   "age_days": 40,
    "score": 68,
    "why": [
     "Product role",
@@ -144,7 +144,7 @@
    "posted": "2026-11-18T13:57:31.965000+00:00",
    "source": "Lever",
    "id": "lv-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "age_days": 38,
+   "age_days": 39,
    "score": 65,
    "why": [
     "Product role",
@@ -163,7 +163,7 @@
    "posted": "2026-11-02T09:23:55.349000+00:00",
    "source": "Lever",
    "id": "lv-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
-   "age_days": 54,
+   "age_days": 55,
    "score": 64,
    "why": [
     "Product role",
@@ -182,7 +182,7 @@
    "posted": "2026-12-14T11:01:00.342000+00:00",
    "source": "Lever",
    "id": "lv-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
-   "age_days": 12,
+   "age_days": 13,
    "score": 64,
    "why": [
     "Product role",
@@ -201,7 +201,7 @@
    "posted": "2026-12-16T05:45:52.741000+00:00",
    "source": "Lever",
    "id": "lv-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9",
-   "age_days": 11,
+   "age_days": 12,
    "score": 64,
    "why": [
     "Product role",
@@ -220,7 +220,7 @@
    "posted": "2026-11-06T22:01:40+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8360386",
-   "age_days": 50,
+   "age_days": 51,
    "score": 55,
    "why": [
     "Product role",
@@ -240,7 +240,7 @@
    "posted": "2026-11-03T17:17:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8348406",
-   "age_days": 53,
+   "age_days": 54,
    "score": 55,
    "why": [
     "Product role",
@@ -260,7 +260,7 @@
    "posted": "2026-10-28T19:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8331852",
-   "age_days": 59,
+   "age_days": 60,
    "score": 52,
    "why": [
     "Product role",
@@ -280,7 +280,7 @@
    "posted": "2026-11-10T20:38:00+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8374607",
-   "age_days": 46,
+   "age_days": 47,
    "score": 50,
    "why": [
     "Product role",
@@ -300,7 +300,7 @@
    "posted": "2026-11-17T04:48:34+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8199593",
-   "age_days": 40,
+   "age_days": 41,
    "score": 47,
    "why": [
     "Product role",
@@ -318,7 +318,7 @@
    "posted": "2026-11-11T20:42:45+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8381041",
-   "age_days": 45,
+   "age_days": 46,
    "score": 43,
    "why": [
     "Product role",
@@ -338,7 +338,7 @@
    "posted": "2026-11-19T20:03:38+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8165265",
-   "age_days": 37,
+   "age_days": 38,
    "score": 43,
    "why": [
     "Product role",
@@ -358,7 +358,7 @@
    "posted": "2026-12-01T14:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8422270",
-   "age_days": 25,
+   "age_days": 26,
    "score": 42,
    "why": [
     "Product role",
@@ -378,7 +378,7 @@
    "posted": "2026-12-17T18:02:43+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8498908",
-   "age_days": 9,
+   "age_days": 10,
    "score": 42,
    "why": [
     "Product role",
@@ -398,7 +398,7 @@
    "posted": "2026-11-12T22:27:06+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384438",
-   "age_days": 44,
+   "age_days": 45,
    "score": 40,
    "why": [
     "Product role",
@@ -417,7 +417,7 @@
    "posted": "2026-11-20T19:52:23+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384780",
-   "age_days": 36,
+   "age_days": 37,
    "score": 40,
    "why": [
     "Product role",
@@ -439,7 +439,7 @@
    "posted": "2026-11-05T23:23:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8356838",
-   "age_days": 51,
+   "age_days": 52,
    "score": 40,
    "why": [
     "Product role",
@@ -458,7 +458,7 @@
    "posted": "2026-11-25T00:03:24+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8415721",
-   "age_days": 32,
+   "age_days": 33,
    "score": 40,
    "why": [
     "Product role",
