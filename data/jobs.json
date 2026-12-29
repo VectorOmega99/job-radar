@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-28T06:42:59+00:00",
+  "generated": "2026-12-29T07:12:39+00:00",
   "companies": [
    {
     "company": "CRED",
@@ -13,7 +13,7 @@
     "company": "Meesho",
     "ats": "lever",
     "ok": true,
-    "postings": 60,
+    "postings": 63,
     "matched": 5
    },
    {
@@ -34,14 +34,14 @@
     "company": "Stripe",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 722,
-    "matched": 9
+    "postings": 720,
+    "matched": 8
    },
    {
     "company": "Coinbase",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 214,
+    "postings": 211,
     "matched": 7
    },
    {
@@ -52,7 +52,7 @@
     "matched": 0
    }
   ],
-  "total": 21,
+  "total": 20,
   "new": 0
  },
  "jobs": [
@@ -64,7 +64,7 @@
    "posted": "2026-12-24T07:58:58.854000+00:00",
    "source": "Lever",
    "id": "lv-zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
-   "age_days": 3,
+   "age_days": 4,
    "score": 100,
    "why": [
     "Product role",
@@ -85,7 +85,7 @@
    "posted": "2026-12-07T10:42:38+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8437953",
-   "age_days": 20,
+   "age_days": 21,
    "score": 95,
    "why": [
     "Product role",
@@ -105,7 +105,7 @@
    "posted": "2026-12-24T07:25:26.436000+00:00",
    "source": "Lever",
    "id": "lv-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
-   "age_days": 3,
+   "age_days": 4,
    "score": 68,
    "why": [
     "Product role",
@@ -125,7 +125,7 @@
    "posted": "2026-11-17T07:58:28+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8328114",
-   "age_days": 40,
+   "age_days": 41,
    "score": 68,
    "why": [
     "Product role",
@@ -144,7 +144,7 @@
    "posted": "2026-11-18T13:57:31.965000+00:00",
    "source": "Lever",
    "id": "lv-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "age_days": 39,
+   "age_days": 40,
    "score": 65,
    "why": [
     "Product role",
@@ -163,7 +163,7 @@
    "posted": "2026-11-02T09:23:55.349000+00:00",
    "source": "Lever",
    "id": "lv-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
-   "age_days": 55,
+   "age_days": 56,
    "score": 64,
    "why": [
     "Product role",
@@ -182,7 +182,7 @@
    "posted": "2026-12-14T11:01:00.342000+00:00",
    "source": "Lever",
    "id": "lv-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
-   "age_days": 13,
+   "age_days": 14,
    "score": 64,
    "why": [
     "Product role",
@@ -201,7 +201,7 @@
    "posted": "2026-12-16T05:45:52.741000+00:00",
    "source": "Lever",
    "id": "lv-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9",
-   "age_days": 12,
+   "age_days": 13,
    "score": 64,
    "why": [
     "Product role",
@@ -220,7 +220,7 @@
    "posted": "2026-11-06T22:01:40+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8360386",
-   "age_days": 51,
+   "age_days": 52,
    "score": 55,
    "why": [
     "Product role",
@@ -240,7 +240,7 @@
    "posted": "2026-11-03T17:17:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8348406",
-   "age_days": 54,
+   "age_days": 55,
    "score": 55,
    "why": [
     "Product role",
@@ -253,26 +253,6 @@
    "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
   },
   {
-   "company": "Stripe",
-   "title": "Staff Product Manager, Risk",
-   "location": "Toronto, Canada",
-   "url": "https://stripe.com/jobs/search?gh_jid=8331852",
-   "posted": "2026-10-28T19:58:01+00:00",
-   "source": "Greenhouse",
-   "id": "gh-stripe-8331852",
-   "age_days": 60,
-   "score": 52,
-   "why": [
-    "Product role",
-    "Senior level",
-    "Based outside your locations",
-    "Mentions payments, machine learning, fraud, credit, risk"
-   ],
-   "first_seen": "2026-12-16",
-   "new": false,
-   "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unpreced"
-  },
-  {
    "company": "Coinbase",
    "title": "Senior Product Manager, Simple Trading",
    "location": "Remote - USA",
@@ -280,7 +260,7 @@
    "posted": "2026-11-10T20:38:00+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8374607",
-   "age_days": 47,
+   "age_days": 48,
    "score": 50,
    "why": [
     "Product role",
@@ -300,7 +280,7 @@
    "posted": "2026-11-17T04:48:34+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8199593",
-   "age_days": 41,
+   "age_days": 42,
    "score": 47,
    "why": [
     "Product role",
@@ -318,7 +298,7 @@
    "posted": "2026-11-11T20:42:45+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8381041",
-   "age_days": 46,
+   "age_days": 47,
    "score": 43,
    "why": [
     "Product role",
@@ -338,7 +318,7 @@
    "posted": "2026-11-19T20:03:38+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8165265",
-   "age_days": 38,
+   "age_days": 39,
    "score": 43,
    "why": [
     "Product role",
@@ -358,7 +338,7 @@
    "posted": "2026-12-01T14:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8422270",
-   "age_days": 26,
+   "age_days": 27,
    "score": 42,
    "why": [
     "Product role",
@@ -378,7 +358,7 @@
    "posted": "2026-12-17T18:02:43+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8498908",
-   "age_days": 10,
+   "age_days": 11,
    "score": 42,
    "why": [
     "Product role",
@@ -398,7 +378,7 @@
    "posted": "2026-11-12T22:27:06+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384438",
-   "age_days": 45,
+   "age_days": 46,
    "score": 40,
    "why": [
     "Product role",
@@ -417,7 +397,7 @@
    "posted": "2026-11-20T19:52:23+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384780",
-   "age_days": 37,
+   "age_days": 38,
    "score": 40,
    "why": [
     "Product role",
@@ -439,7 +419,7 @@
    "posted": "2026-11-05T23:23:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8356838",
-   "age_days": 52,
+   "age_days": 53,
    "score": 40,
    "why": [
     "Product role",
@@ -458,7 +438,7 @@
    "posted": "2026-11-25T00:03:24+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8415721",
-   "age_days": 33,
+   "age_days": 34,
    "score": 40,
    "why": [
     "Product role",
