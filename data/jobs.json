@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2027-01-01T06:59:09+00:00",
+  "generated": "2027-01-02T06:25:55+00:00",
   "companies": [
    {
     "company": "CRED",
@@ -34,14 +34,14 @@
     "company": "Stripe",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 717,
+    "postings": 716,
     "matched": 8
    },
    {
     "company": "Coinbase",
     "ats": "greenhouse",
     "ok": true,
-    "postings": 211,
+    "postings": 210,
     "matched": 7
    },
    {
@@ -53,7 +53,7 @@
    }
   ],
   "total": 20,
-  "new": 0
+  "new": 1
  },
  "jobs": [
   {
@@ -64,13 +64,12 @@
    "posted": "2026-12-24T07:58:58.854000+00:00",
    "source": "Lever",
    "id": "lv-zeta-06627b3f-1eac-4fca-9ca2-dc992e2fdcd5",
-   "age_days": 7,
-   "score": 100,
+   "age_days": 8,
+   "score": 95,
    "why": [
     "Product role",
     "Senior level",
     "Location fits",
-    "Posted this week",
     "Mentions upi, payments, onboarding, lending, credit"
    ],
    "first_seen": "2026-12-25",
@@ -85,7 +84,7 @@
    "posted": "2026-12-07T10:42:38+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8437953",
-   "age_days": 24,
+   "age_days": 25,
    "score": 95,
    "why": [
     "Product role",
@@ -98,26 +97,6 @@
    "snippet": "Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn’t a place for complacency. It’s a place to be pus"
   },
   {
-   "company": "Meesho",
-   "title": "Product Manager II - Mall",
-   "location": "Bangalore, Karnataka",
-   "url": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
-   "posted": "2026-12-24T07:25:26.436000+00:00",
-   "source": "Lever",
-   "id": "lv-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
-   "age_days": 7,
-   "score": 68,
-   "why": [
-    "Product role",
-    "Location fits",
-    "Posted this week",
-    "Mentions growth, experimentation, consumer, a/b, metrics"
-   ],
-   "first_seen": "2026-12-25",
-   "new": false,
-   "snippet": "About the Team \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because of"
-  },
-  {
    "company": "Stripe",
    "title": "Product Lead, Payments",
    "location": "Singapore",
@@ -125,7 +104,7 @@
    "posted": "2026-11-17T07:58:28+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8328114",
-   "age_days": 44,
+   "age_days": 45,
    "score": 68,
    "why": [
     "Product role",
@@ -144,7 +123,7 @@
    "posted": "2026-11-18T13:57:31.965000+00:00",
    "source": "Lever",
    "id": "lv-meesho-bb950ba6-dd50-4caf-9c52-00d5168a59a5",
-   "age_days": 43,
+   "age_days": 44,
    "score": 65,
    "why": [
     "Product role",
@@ -163,7 +142,7 @@
    "posted": "2026-11-02T09:23:55.349000+00:00",
    "source": "Lever",
    "id": "lv-meesho-53005159-4003-4df0-b8ae-9b4455eaf41f",
-   "age_days": 59,
+   "age_days": 60,
    "score": 64,
    "why": [
     "Product role",
@@ -182,7 +161,7 @@
    "posted": "2026-12-14T11:01:00.342000+00:00",
    "source": "Lever",
    "id": "lv-meesho-e184b67a-5aad-4a55-b27d-9d9c1ee4f83b",
-   "age_days": 17,
+   "age_days": 18,
    "score": 64,
    "why": [
     "Product role",
@@ -195,13 +174,32 @@
   },
   {
    "company": "Meesho",
+   "title": "Product Manager II - Mall",
+   "location": "Bangalore, Karnataka",
+   "url": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+   "posted": "2026-12-24T07:25:26.436000+00:00",
+   "source": "Lever",
+   "id": "lv-meesho-e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+   "age_days": 8,
+   "score": 64,
+   "why": [
+    "Product role",
+    "Location fits",
+    "Mentions growth, experimentation, consumer, a/b, metrics"
+   ],
+   "first_seen": "2026-12-25",
+   "new": false,
+   "snippet": "About the Team \nProduct Management in Meesho closely resembles our rocketship growth. Because we obsess over understanding customer behaviour, we’ve been able to carve out an e-commerce niche in Tier 2/3/4 towns in Bharat. Our business growth is testimony to a singular focus on how we think of ‘product’ for our unique customers - ones that have barely shopped online, but are now able to because of"
+  },
+  {
+   "company": "Meesho",
    "title": "Product Manager II - Ranking",
    "location": "Bangalore, Karnataka",
    "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9",
    "posted": "2026-12-16T05:45:52.741000+00:00",
    "source": "Lever",
    "id": "lv-meesho-9205b29b-1f94-46b9-93b9-585cb0aebcd9",
-   "age_days": 16,
+   "age_days": 17,
    "score": 64,
    "why": [
     "Product role",
@@ -220,7 +218,7 @@
    "posted": "2026-11-06T22:01:40+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8360386",
-   "age_days": 55,
+   "age_days": 56,
    "score": 55,
    "why": [
     "Product role",
@@ -240,7 +238,7 @@
    "posted": "2026-11-03T17:17:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8348406",
-   "age_days": 58,
+   "age_days": 59,
    "score": 55,
    "why": [
     "Product role",
@@ -260,7 +258,7 @@
    "posted": "2026-11-10T20:38:00+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8374607",
-   "age_days": 51,
+   "age_days": 52,
    "score": 50,
    "why": [
     "Product role",
@@ -280,7 +278,7 @@
    "posted": "2026-11-17T04:48:34+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8199593",
-   "age_days": 45,
+   "age_days": 46,
    "score": 47,
    "why": [
     "Product role",
@@ -298,7 +296,7 @@
    "posted": "2026-11-11T20:42:45+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8381041",
-   "age_days": 50,
+   "age_days": 51,
    "score": 43,
    "why": [
     "Product role",
@@ -318,7 +316,7 @@
    "posted": "2026-11-19T20:03:38+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8165265",
-   "age_days": 42,
+   "age_days": 43,
    "score": 43,
    "why": [
     "Product role",
@@ -338,7 +336,7 @@
    "posted": "2026-12-01T14:58:01+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8422270",
-   "age_days": 30,
+   "age_days": 31,
    "score": 42,
    "why": [
     "Product role",
@@ -358,7 +356,7 @@
    "posted": "2026-12-17T18:02:43+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8498908",
-   "age_days": 14,
+   "age_days": 15,
    "score": 42,
    "why": [
     "Product role",
@@ -378,7 +376,7 @@
    "posted": "2026-11-12T22:27:06+00:00",
    "source": "Greenhouse",
    "id": "gh-stripe-8384438",
-   "age_days": 49,
+   "age_days": 50,
    "score": 40,
    "why": [
     "Product role",
@@ -392,23 +390,23 @@
   {
    "company": "Stripe",
    "title": "Product Manager, Payment Methods, EMEA",
-   "location": "London",
-   "url": "https://stripe.com/jobs/search?gh_jid=8384780",
-   "posted": "2026-11-20T19:52:23+00:00",
+   "location": "Dublin",
+   "url": "https://stripe.com/jobs/search?gh_jid=8406995",
+   "posted": "2026-11-20T19:53:56+00:00",
    "source": "Greenhouse",
-   "id": "gh-stripe-8384780",
-   "age_days": 41,
+   "id": "gh-stripe-8406995",
+   "age_days": 42,
    "score": 40,
    "why": [
     "Product role",
     "Based outside your locations",
     "Mentions upi, payments, investments, credit, agentic"
    ],
-   "first_seen": "2026-12-31",
-   "new": false,
+   "first_seen": "2027-01-02",
+   "new": true,
    "snippet": "Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies, from the world’s largest enterprises to the most ambitious startups use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprece",
    "other_locations": [
-    "Dublin"
+    "London"
    ]
   },
   {
@@ -419,7 +417,7 @@
    "posted": "2026-11-05T23:23:23+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8356838",
-   "age_days": 56,
+   "age_days": 57,
    "score": 40,
    "why": [
     "Product role",
@@ -438,7 +436,7 @@
    "posted": "2026-11-25T00:03:24+00:00",
    "source": "Greenhouse",
    "id": "gh-coinbase-8415721",
-   "age_days": 37,
+   "age_days": 38,
    "score": 40,
    "why": [
     "Product role",
